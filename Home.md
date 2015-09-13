@@ -1,3 +1,5 @@
+The official home page for this repository is at http://www.hempstick.org/The_Official_Hempstick_Site/Flight_Sim_3D_Models.html
+
 This repository contains F16 parts 3D models in SolidWorks file format. Most of the parts are cockpit parts, including consoles, control panels, and knobs, etc. I intend it to serve as a collection of part reference library for building and devising your own simulator cockpit.
 
 Most of the parts modeled here are authentic F16 parts or from F16 simulators. I acquire the parts then hand measure them with a caliper, height gauge, etc., just your basic hand measuring tools. No 3D scanners or CMMs, although I would love to have one. But good ones fitting my requirements are expensive. I try to measure them as accurately as I can (sub-mm accuracy whenever possible).
